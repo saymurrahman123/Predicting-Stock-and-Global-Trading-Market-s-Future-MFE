@@ -60,7 +60,7 @@ The picture above shows the whole pipeline in five blocks: **A** prepares the da
 
 ---
 
-## 📊 The dataset (built by me)
+## 📊 Creating Custom Dataset
 
 <p align="center"><img src="assets/dataset.svg" alt="How the dataset was built" width="100%"></p>
 
