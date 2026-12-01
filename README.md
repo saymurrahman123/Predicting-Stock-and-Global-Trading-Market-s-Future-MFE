@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://www.kaggle.com/datasets/sheikhsaymur/forex-and-gold-mfemae-414-features-11y-and-5y"><img src="https://img.shields.io/badge/Dataset-Kaggle-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle dataset"></a>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
   <img src="https://img.shields.io/badge/MetaTrader%204-MQL4-0d366b" alt="MetaTrader 4 / MQL4">
   <img src="https://img.shields.io/badge/Markets-EUR%2FUSD%20%7C%20XAU%2FUSD-eda100" alt="EUR/USD and XAU/USD">
 </p>
