@@ -176,18 +176,3 @@ The model was retrained from scratch on the gold signal trades and tested on the
 <p align="center"><img src="assets/xauusd_balance.png" alt="Account balance on the XAU/USD test trades at 0, 10 and 20 point spreads" width="100%"></p>
 
 Without knowing anything about the provider's strategy, the model improved the return, profit factor, Sharpe ratio and drawdown at every spread. The account ended at **$33,865**, against **$31,420** for the original signals. Most of the gain came in the last ~110 trades, and the test set is small, so I see this as a promising case study rather than proof.
-
-### The honest bits ⚠️
-
-- The higher return comes with a large drawdown: **46.59%** on EUR/USD.
-- The tested spreads are small (0.1 and 0.3 pips on EUR/USD), and commissions aren't included.
-- The walk-forward confidence intervals are wide and include zero.
-- This is a historical simulation. Live trading, especially around big news, can behave differently.
-
-*This is a personal project for learning and experimenting. It is not financial advice.*
-
----
-
-## 🛠️ Built with
-
-`MQL4 / MetaTrader 4` for data collection and trade replay · `Python` · `PyTorch` · `pandas` · `scikit-learn` · `XGBoost`
