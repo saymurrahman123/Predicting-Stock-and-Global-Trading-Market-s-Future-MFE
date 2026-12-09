@@ -168,9 +168,7 @@ The model was retrained from scratch on the gold signal trades and tested on the
 |---|---|---|---|---|---|---|
 | 0 pts | Original signals | +214.20% | 1.487 | 0.182 | 14.01% | 52.24% |
 | 0 pts | **Our model** | **+238.65%** | **1.622** | **0.231** | **11.82%** | **57.41%** |
-| 10 pts | Original signals | +207.41% | 1.478 | 0.179 | 14.03% | 52.24% |
 | 10 pts | **Our model** | **+231.35%** | **1.610** | **0.227** | **11.82%** | **57.18%** |
-| 20 pts | Original signals | +200.76% | 1.469 | 0.176 | 14.05% | 52.24% |
 | 20 pts | **Our model** | **+214.73%** | **1.591** | **0.220** | **11.82%** | **56.94%** |
 
 <p align="center"><img src="assets/xauusd_balance.png" alt="Account balance on the XAU/USD test trades at 0, 10 and 20 point spreads" width="100%"></p>
